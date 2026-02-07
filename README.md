@@ -24,20 +24,20 @@ git clone https://github.com/your-username/nano-banana.git
 Navigate into the directory:
 
 Bash
-cd nano-banana
-Install dependencies:
+``cd nano-banana
+Install dependencies:``
 
 Bash
-npm install
+``npm install
 Development
-To run the development server:
+To run the development server:``
 
 Bash
-npm run dev
-Open http://localhost:3000 with your browser to see the result.
+``npm run dev
+Open http://localhost:3000 with your browser to see the result.``
 
 📁 Project Structure
-app/: Contains the main application routes and layouts.
+``app/: Contains the main application routes and layouts.``
 
 public/: Static assets like images and fonts.
 
