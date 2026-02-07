@@ -1,31 +1,50 @@
-<<<<<<< HEAD
-# nano-banana
-=======
-# Nano Banana
+Nano-Banana 🍌
+A modern web application built with high-performance frameworks and a sleek user interface. This project focuses on clean architecture and responsive design.
 
-Premium Scrollytelling E-commerce Site.
+🛠️ Tech Stack
+Based on the project structure, this application utilizes:
 
-## Setup
+Framework: Next.js (App Router)
 
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
+Styling: Tailwind CSS
 
-2. Add Images:
-   Place your image sequences in `public/images/`.
-   - `public/images/mango/1.webp` to `120.webp`
-   - `public/images/chocolate/1.webp` to `120.webp`
-   - `public/images/pomegranate/1.webp` to `120.webp`
+Language: TypeScript
 
-3. Run Dev Server:
-   ```bash
-   npm run dev
-   ```
+Linting: ESLint
 
-4. Build for Production (Static Export):
-   ```bash
-   npm run build
-   ```
-   Output will be in `out/` folder.
->>>>>>> a7a54eb (Initial project setup)
+🚀 Getting Started
+Prerequisites
+Make sure you have Node.js installed on your machine.
+
+Installation
+Clone the repository:
+
+Bash
+git clone https://github.com/your-username/nano-banana.git
+Navigate into the directory:
+
+Bash
+cd nano-banana
+Install dependencies:
+
+Bash
+npm install
+Development
+To run the development server:
+
+Bash
+npm run dev
+Open http://localhost:3000 with your browser to see the result.
+
+📁 Project Structure
+app/: Contains the main application routes and layouts.
+
+public/: Static assets like images and fonts.
+
+package.json: Project dependencies and scripts.
+
+🤝 Contributing
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+📄 License
+This project is licensed under the MIT License.
