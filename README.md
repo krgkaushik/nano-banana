@@ -1,5 +1,5 @@
 Nano-Banana 🍌
-A modern web application built with high-performance frameworks and a sleek user interface. This project focuses on clean architecture and responsive design.
+A modern web application built with high-performance frameworks and a sleek user interface. This project focuses on clean architecture and responsive design
 
 🛠️ Tech Stack
 Based on the project structure, this application utilizes:
